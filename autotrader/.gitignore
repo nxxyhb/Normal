@@ -4,3 +4,4 @@ STOP
 __pycache__/
 .pytest_cache/
 .env
+.venv/
